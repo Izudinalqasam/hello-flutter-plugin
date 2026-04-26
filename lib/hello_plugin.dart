@@ -24,4 +24,9 @@ class HelloPlugin {
     debugPrint("Say Goodbye");
     return "Goodbye";
   }
+
+  String saySomethigHelful() {
+    debugPrint("Say Something Helpful");
+    return "Something Helpful";
+  }
 }
