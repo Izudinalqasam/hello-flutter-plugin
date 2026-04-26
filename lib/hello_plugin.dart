@@ -20,7 +20,7 @@ class HelloPlugin {
     return total;
   }
 
-  void sayGoodbye() {
+  String sayGoodbye() {
     debugPrint("Say Goodbye");
   }
 }
