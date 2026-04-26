@@ -13,4 +13,14 @@ class HelloPlugin {
   Future<String?> getPlatformVersion() {
     return HelloPluginPlatform.instance.getPlatformVersion();
   }
+
+  int sayHello() {
+    debugPrint("Say Hello");
+    int total = 0;
+    return total;
+  }
+
+  void sayGoodbye() {
+    debugPrint("Say Goodbye");
+  }
 }
