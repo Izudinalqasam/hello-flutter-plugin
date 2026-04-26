@@ -22,5 +22,6 @@ class HelloPlugin {
 
   String sayGoodbye() {
     debugPrint("Say Goodbye");
+    return "Goodbye";
   }
 }
